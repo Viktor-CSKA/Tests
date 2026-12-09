@@ -1,0 +1,26 @@
+HTTP 404 Not Found — 48 ms
+
+Date: Wed, 09 Dec 2026 19:01:30 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 2
+Connection: keep-alive
+access-control-allow-credentials: true
+Cache-Control: max-age=43200
+etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599977
+x-ratelimit-reset: 1796832022
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Age: 14450
+cf-cache-status: HIT
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ttGsm9%2BQdFi65vsKWhSjhlQXDEs1cYoz15DmIY2LWszaayoE11bYCpJIvBRkHPbhu4sKCwG9kbVVRF0mK6%2BftX0t3QPYR2NkdeZIl1MDvsGOjl1uAP5RPLlF1E99ccVH8ZThIn95WCLgCkUDSw0C"}]}
+Server: cloudflare
+CF-RAY: a6764242aeab3584-DFW
+alt-svc: h3=":443"; ma=86400
+
+{}
