@@ -1,0 +1,29 @@
+HTTP 201 Created — 50 ms
+
+Date: Fri, 11 Dec 2026 22:02:03 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 15
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-expose-headers: Location
+Cache-Control: no-cache
+etag: W/"f-4jjw4Y8q22Yv1PV9m28FczJgjzk"
+expires: -1
+location: https://jsonplaceholder.typicode.com/posts/101
+pragma: no-cache
+vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599996
+x-ratelimit-reset: 1797028756
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=EX2C%2FCGHWtDu%2B1KOos6ysTKJE4C3G5QFR6BJAethHL3PyhndMRQRTXg8s1Igcb5iqKBYHTAzIw1EtYKfT%2FIGUBikXZwbbdHfjzoLrrNYo1kA27RLdpi8cVlK7lhFzJli7%2Bc6cVe5iSeAxzqhxfFt"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a687c57c1e6b137d-ATL
+alt-svc: h3=":443"; ma=86400
+
+{
+  "id": 101
+}
